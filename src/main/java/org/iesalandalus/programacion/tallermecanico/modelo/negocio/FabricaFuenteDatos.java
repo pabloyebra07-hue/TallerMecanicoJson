@@ -2,7 +2,7 @@ package org.iesalandalus.programacion.tallermecanico.modelo.negocio;
 
 import org.iesalandalus.programacion.tallermecanico.modelo.negocio.ficheros.xml.FuenteDatosFicherosXML;
 import org.iesalandalus.programacion.tallermecanico.modelo.negocio.json.FuenteDatosFicherosJSON;
-import org.iesalandalus.programacion.tallermecanico.modelo.negocio.mysql.FuenteDatosFicherosMySQL;
+import org.iesalandalus.programacion.tallermecanico.modelo.negocio.MySql.FuenteDatosFicherosMySQL;
 
 
 public enum FabricaFuenteDatos {
